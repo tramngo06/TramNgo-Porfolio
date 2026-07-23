@@ -13,28 +13,26 @@ const experiences = [
     company: "Innovate Springfield",
     location: "Springfield, IL",
     description: [
-      "Manage data of 60+ clients in CRM platform, ensuring accurate records for subscriptions, billing, room reservations, event scheduling to support day-to-day business operations",
-      "Standardized and validated customer records using Python to improve data quality and maintain customer data consistency",
-      "Collaborate with supervisors on API-driven data workflows to validate user input and ensure customer record is accurately transferred into customer datasets",
-      "Analyzed customer record by visualizing, identifying customer and business relationships using Python to support business, including a 30.4% month-over-month revenue increase by source",
-      "Coordinate daily operation by managing membership and customer service, communications workflows to ensure efficiency of  business operations"
+      "Oversaw 60+ clients records, achieving a 30.4% revenue increase month-to-month through effective memberships, billings, events, and reservations",
+      "Developed Python-based data cleaning and validation (Pandas, Numpy, PowerBi dashboard) to standardize 23 customer attributes, reduced processing time by 96% (10 hours → 20 minutes)",
+      "Coordinate daily workspace and event operations, maintaining relationships and networks with 57+ companies and organizations",
     ]
   },
 
   {
     date: "Jan 2024 - March 2025",
-    title: "Spotify Music Researcher",
+    title: "AI/ML Recommendation Systems Researcher",
     company: "Knox College",
     location: "Galesburg, IL",
     description: [
-      "Developed scalable Machine Learning recommendation pipelines processing over 1 million user interaction records to enhance user engagement by automatically suggest songs based on their preferences",
-      "Performed exploratory data analysis data visualization to identify insights in artists, songs, and user preference",
-      "Engineered content-based recommendation models using Python, pandas, and machine learning workflows to optimize user preference matching",
+      "Built an ML analytics + eval pipelines (Pandas, Top-K rankings) that automates recommendation workflow across 1 million user records and 6 million tracks, reducing processing time from 1 hour to 8 minutes",
+      "Performed EDA using Python to identify and uncover user listening patterns and music trends from 66 millions + songs, saving 99% analyzing time of human analyzing",
+      "Conducted user evaluation sessions and tested 5 participants, receiving 80% acceptance rate based on playlist preference feedback",
 
     ]
   }, 
   {
-    date: "June2024-june2025",
+    date: "June 2024 -June 2025",
     title: "Stastic/Mathematics Teaching Assistant",
     company: "Knox College",
     location: "Galesburg, IL",
@@ -67,12 +65,12 @@ export default function Experience() {
       <div className="max-w-6xl mx-auto">
 
         <div className="mb-16">
-          <h2 className="text-5xl tracking-[0.2em] font-bold">
-            Experience
+          <h2 className="text-5xl tracking-[0.2em] text-center font-bold">
+            Experiences
           </h2>
 
           <p className="text-gray-400 mt-5 text-3xl">
-            My <span className="text-pink-300 italic">Journey</span>
+            My Productive <span className="text-pink-300 italic">Career</span>
           </p>
         </div>
 

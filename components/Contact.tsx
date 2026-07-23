@@ -1,70 +1,88 @@
+import Image from "next/image";
 import { Playfair_Display } from "next/font/google";
+
 const playfair = Playfair_Display({
   subsets: ["latin"],
   style: ["italic"],
 });
 
-export default function Contact(){
-    return (
-        <section
-        id="contact"
-        className="min-h-screen bg-gradient-to-b from-[#12081f] to-black text-white px-20 py-32"
-        >
-            <div className="max-w-4xl mx-auto text-center">
-                <h2 className="text-5xl font-bold tracking-[0.2em]">
-                    Contact 
-                </h2>
-                <p className="mt-4">
-                    Thank you for visiting my portfolio, I would love to connect with you. Feel free to send me an email, I read every one. 
-                    <span className={`${playfair.className} ms-4 text-4xl text-pink-300`}>
-                        Let's Talk!
-                    </span>
+export default function Contact() {
+  return (
+    <section
+      id="contact"
+      className="min-h-screen flex flex-col items-center px-10 py-20"
+    >
+      {/* Section Title */}
+      <h1 className="text-5xl tracking-[0.2em] font-bold mt-4">
+        Contact
+      </h1>
+
+      {/* Main Card */}
+      <div className="mt-5 w-full max-w-7xl border border-pink-300">
+        <div className="grid md:grid-cols-2">
+          
+          {/* Left */}
+          <div className="relative h-[700px] border-r border-pink-300">
+            <Image
+              src="/profile.PNG"
+              alt="Contact"
+              fill
+              className="object-cover"
+            />
+          </div>
+
+          {/* Right */}
+          <div className="flex flex-col">
+
+            {/* Top */}
+            <div className="flex-1 border-b border-pink-300 flex items-center justify-center">
+              <div>
+                <h3
+                  className={`${playfair.className} text-5xl text-pink-300`}
+                >
+                  Let's Work Together
+                </h3>
+              </div>
+            </div>
+
+            {/* Bottom */}
+            <div className="h-64 flex items-center justify-center">
+              <div className="space-y-4">
+
+                <p className="text-pink-300">
+                  Email:
+                  <span className="italic ms-10">
+                    tramthibichngo@gmail.com
+                  </span>
                 </p>
 
-                {/*Contact Info*/}
-                <div className="mt-16">
-                    <div>
-                        <p className ="text-pink-300"></p>
-                        <a
-                        href="tramthibichngo@gmail.com"
-                        className="text-xl hover:text-pink-300 transition"
-                        >
-                            tramthibichngo@gmail.com
-                        </a>
-                    </div>
-                    <div>
-                        <p className ="text-pink-300"></p>
-                        <a
-                        href="https://www.linkedin.com/in/tram-ngo-thi-bich-87613a242/"
-                        target="_blank"
-                        rel="nonopener nonreferer"
-                        className="mt-5 text-xl text-white hover:text-pink-300 hover:underline transition duration-300"
-                        >
-                            Linkedin
-                        </a>
-                        <p className ="text-pink-300"></p>
-                        <a
-                        href="https://github.com/tramngo06"
-                        target="_blank"
-                        rel="nonopener nonreferer"
-                        className="mt-5 text-xl text-white hover:text-pink-300 hover:underline transition duration-300"
-                        >
-                            Github
-                        </a>
-                        
-                    </div>
-                    
-                    {/* Resume Button */}
-                    <div className="mt-16">
-                        <button 
-              onClick={() => window.open("DS Resume - Google Docs.pdf", "_blank")}
-              className="px-6 py-3 rounded-full border border-pink-300 text-pink-400 hover:bg-pink-50">
-                Download Resume
-              </button>
-                    </div>
+                <p className="text-pink-300">
+                  Phone:
+                  <span className="italic ms-10">
+                    (309) 973-9082
+                  </span>
+                </p>
 
-                </div>
+                <p className="text-pink-300">
+                  LinkedIn:
+                  <span className="italic ms-8">
+                    https://www.linkedin.com/in/tram-ngo-thi-bich-87613a242/
+                  </span>
+                </p>
+
+                <p className="text-pink-300">
+                  GitHub:
+                  <span className="italic ms-10">
+                    https://github.com/tramngo06
+                  </span>
+                </p>
+
+              </div>
             </div>
-        </section>
-    )
+
+          </div>
+        </div>
+      </div>
+    </section>
+  );
 }
