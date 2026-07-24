@@ -25,7 +25,7 @@ technologies:
 "Python • SQL • Jupyter Notebook • Data Visualization • Big Data Analysis",
 
 video:
-"",
+"https://www.youtube.com/embed/pGntmcy_HX8",
 
 github:
 "https://github.com/tramngo06/Spotify-Recommender-System"
@@ -92,7 +92,7 @@ title:
 "Social Media Mood Tracker",
 
 description:
-"Computer can think like human! This project will use AI/ML to classify wheter a social media post/content/status is positive, negative, or neutral. This is a foundation step to help remove and block any toxic contents.",
+"Computer can think like human! This project will use AI/ML to classify wheter a social media post/content/status is positive, negative, or neutral. This is a foundation step to help remove and block any toxic contents. This is built using [re-trained models on HuggingFace.",
 
 role:
 "Performed EDA, processed text data, and developed NLP models to classify sentiment and analyze social media trends.",
