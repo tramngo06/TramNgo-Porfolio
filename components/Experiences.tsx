@@ -21,7 +21,7 @@ const experiences = [
 
   {
     date: "Jan 2024 - March 2025",
-    title: "AI/ML Recommendation Systems Researcher",
+    title: "Machine Learning Recommendation Systems Researcher",
     company: "Knox College",
     location: "Galesburg, IL",
     description: [

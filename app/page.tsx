@@ -43,7 +43,7 @@ export default function Home() {
             </h1>
 
             <h2 className="mt-4 text-2xl text-pink-200">
-              AI / ML Engineer & Data Scientist
+              Aspring AI/ML Engineer 
             </h2>
 
             <p className="mt-6 max-w-xl text-gray-300">
